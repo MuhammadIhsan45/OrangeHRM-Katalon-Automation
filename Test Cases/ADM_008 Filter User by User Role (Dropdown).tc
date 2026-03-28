@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>ADM_008 Filter User by User Role (Dropdown)</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ccaee6da-5cd4-4b24-a3f5-42b1cddaa1cf</testCaseGuid>
+</TestCaseEntity>

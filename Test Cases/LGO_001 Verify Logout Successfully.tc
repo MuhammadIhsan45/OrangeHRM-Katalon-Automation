@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>LGO_001 Verify Logout Successfully</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>39e6e2ad-9ba9-49ce-afc8-de84e97693b3</testCaseGuid>
+</TestCaseEntity>

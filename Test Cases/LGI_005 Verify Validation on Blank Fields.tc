@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>LGI_005 Verify Validation on Blank Fields</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>166b5b4e-e36d-4702-a7c0-453aa68e992e</testCaseGuid>
+</TestCaseEntity>

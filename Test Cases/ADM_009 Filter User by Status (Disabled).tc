@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>ADM_009 Filter User by Status (Disabled)</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d607c479-8aba-4644-800d-5621188e723a</testCaseGuid>
+</TestCaseEntity>

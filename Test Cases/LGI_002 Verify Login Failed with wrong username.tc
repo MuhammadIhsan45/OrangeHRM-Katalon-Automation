@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>LGI_002 Verify Login Failed with wrong username</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d1270331-fa71-4314-9083-c5ad3804652c</testCaseGuid>
+</TestCaseEntity>
